@@ -106,6 +106,5 @@ The timer on its own uses very little. The garden is the heavy part, so it draws
 **Requirements:** macOS 14 Sonoma or later, on Apple silicon or Intel. About 15 MB on disk.
 
 ## Credits
-- Designed and built with Claude.
 - Lettering: Patrick Hand © 2010–2012 Patrick Wagesreiter, under the SIL Open Font License 1.1.
 - All artwork, 3D models, sounds and code are original to Pomodony.
